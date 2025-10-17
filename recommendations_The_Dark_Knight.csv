@@ -1,0 +1,11 @@
+Series_Title,Released_Year,Genre,IMDB_Rating,Director,Runtime,similarity_score
+Batman Begins,2005,"Action, Adventure",8.2,Christopher Nolan,140 min,0.4972695439566022
+The Dark Knight Rises,2012,"Action, Adventure",8.4,Christopher Nolan,164 min,0.4423228384102751
+The Prestige,2006,"Drama, Mystery, Sci-Fi",8.5,Christopher Nolan,130 min,0.2895479775660046
+Dunkirk,2017,"Action, Drama, History",7.8,Christopher Nolan,106 min,0.27482151043914993
+Inception,2010,"Action, Adventure, Sci-Fi",8.8,Christopher Nolan,148 min,0.2245208770620739
+Interstellar,2014,"Adventure, Drama, Sci-Fi",8.6,Christopher Nolan,169 min,0.21213686455597414
+Memento,2000,"Mystery, Thriller",8.4,Christopher Nolan,113 min,0.20533830732067349
+Kill Bill: Vol. 1,2003,"Action, Crime, Drama",8.1,Quentin Tarantino,111 min,0.19129764642636227
+Man on Fire,2004,"Action, Crime, Drama",7.7,Tony Scott,146 min,0.18439939376350287
+3:10 to Yuma,2007,"Action, Crime, Drama",7.7,James Mangold,122 min,0.16062755633044362

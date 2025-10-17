@@ -1,0 +1,11 @@
+Series_Title,Released_Year,Genre,IMDB_Rating,Director,Runtime,similarity_score
+Interstellar,2014,"Adventure, Drama, Sci-Fi",8.6,Christopher Nolan,169 min,0.42523957935473644
+The Prestige,2006,"Drama, Mystery, Sci-Fi",8.5,Christopher Nolan,130 min,0.35980272108284994
+Batman Begins,2005,"Action, Adventure",8.2,Christopher Nolan,140 min,0.3572456567602665
+Predator,1987,"Action, Adventure, Sci-Fi",7.8,John McTiernan,107 min,0.29735939258512367
+The Dark Knight Rises,2012,"Action, Adventure",8.4,Christopher Nolan,164 min,0.29354504358012545
+Serenity,2005,"Action, Adventure, Sci-Fi",7.8,Joss Whedon,119 min,0.2893423472610314
+Mad Max 2,1981,"Action, Adventure, Sci-Fi",7.6,George Miller,96 min,0.28669179232798725
+Edge of Tomorrow,2014,"Action, Adventure, Sci-Fi",7.9,Doug Liman,113 min,0.2836992585118578
+Star Wars: Episode VII - The Force Awakens,2015,"Action, Adventure, Sci-Fi",7.9,J.J. Abrams,138 min,0.28311993648768824
+X-Men: Days of Future Past,2014,"Action, Adventure, Sci-Fi",7.9,Bryan Singer,132 min,0.28145976698780334

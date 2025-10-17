@@ -1,0 +1,11 @@
+Series_Title,Released_Year,Genre,IMDB_Rating,Director,Runtime,similarity_score
+The Green Mile,1999,"Crime, Drama, Fantasy",8.6,Frank Darabont,189 min,0.2938877384706733
+Mystic River,2003,"Crime, Drama, Mystery",7.9,Clint Eastwood,138 min,0.12606380108092902
+Mr. Smith Goes to Washington,1939,"Comedy, Drama",8.1,Frank Capra,129 min,0.11591260088870882
+It's a Wonderful Life,1946,"Drama, Family, Fantasy",8.6,Frank Capra,130 min,0.11021102898701884
+Sin City,2005,"Crime, Thriller",8.0,Frank Miller,124 min,0.10028376333471685
+Short Cuts,1993,"Comedy, Drama",7.7,Robert Altman,188 min,0.096437568535694
+The Shop Around the Corner,1940,"Comedy, Drama, Romance",8.1,Ernst Lubitsch,99 min,0.09626480810499013
+Dev.D,2009,"Drama, Romance",8.0,Anurag Kashyap,144 min,0.09325726382074159
+Funny Games,1997,"Crime, Drama, Thriller",7.6,Michael Haneke,108 min,0.09022438294322979
+Unforgiven,1992,"Drama, Western",8.2,Clint Eastwood,130 min,0.09001561766407316
